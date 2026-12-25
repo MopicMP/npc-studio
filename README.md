@@ -1,6 +1,6 @@
 # NPC Studio
 
-**The beta version of the mod will be out by the end of next week (by January 3). It will appear on CurseForge under a new name, because NPC Studio is already taken there; we will announce the name here. Some of the content will be temporarily cut, so that the beta is a working version.**
+**The beta version of the mod will be out by the end of next week (by January 3). It will appear on CurseForge under a new name, Dramatis, because NPC Studio is already taken there. Some of the content will be temporarily cut, so that the beta is a working version.**
 
 **We are sorry for the delay. We are back and already returning to the mod: we are actively working on the beta, and future updates will come out regularly. If you have any questions, please be sure to [ask](https://github.com/MopicMP/npc-studio/issues).**
 
@@ -221,7 +221,7 @@ None of this extends to third-party material: see above.
 
 ## По-русски
 
-**Бета-версия мода выйдет до конца следующей недели (до 3 января). На CurseForge она появится под новым названием, потому что имя NPC Studio там уже занято; название мы объявим здесь. Часть контента будет временно вырезана, чтобы на выходе получилась рабочая версия.**
+**Бета-версия мода выйдет до конца следующей недели (до 3 января). На CurseForge она появится под новым названием, Dramatis, потому что имя NPC Studio там уже занято. Часть контента будет временно вырезана, чтобы на выходе получилась рабочая версия.**
 
 **Извиняемся за задержку. Мы снова в строю и уже возвращаемся к моду: активно работаем над бета-версией, а будущие обновления будут выходить регулярно. Если у вас будут вопросы, обязательно [спрашивайте](https://github.com/MopicMP/npc-studio/issues).**
 
